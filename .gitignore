@@ -1,0 +1,52 @@
+# Binaries and executables
+bin/
+contrail
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Contrail database and dynamic runtime files
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/*.db-journal
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+*.journal
+
+# Sensitive Environment Files & Credentials
+.env*
+!.env.example
+*.key
+*.pem
+*.crt
+*.cert
+*.pfx
+*.p12
+
+# Log files
+*.log
+logs/
+
+# Temporary and Scratch Directories
+tmp/
+temp/
+scratch/
+
+# IDE & Editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Test artifacts
+coverage.out
+profile.out
