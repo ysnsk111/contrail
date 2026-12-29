@@ -44,7 +44,7 @@ The maintainers claim **no ownership** of any third-party data. All rights stay 
 
 ### 5. Takedown and contact
 
-Data providers who want their data removed, attributed differently, or rate-limited further can contact **jake@veyino.org**. We will act on such requests promptly.
+Data providers who want their data removed, attributed differently, or rate-limited further can contact **team@veyino.org**. We will act on such requests promptly.
 
 ---
 
@@ -86,4 +86,4 @@ OpenSky 数据须引用论文：Schäfer 等，《Bringing Up OpenSky: A Large-s
 
 ### 5. 下架与联系
 
-数据提供方如需下架数据、调整署名或进一步限流，请联系 **jake@veyino.org**，我们会尽快处理。
+数据提供方如需下架数据、调整署名或进一步限流，请联系 **team@veyino.org**，我们会尽快处理。
